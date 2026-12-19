@@ -1,0 +1,16 @@
+ray 0 hits 3694140 peak 12 first 24009 last 0
+ray 1 hits 4666401 peak 8 first 13 last 1
+ray 2 hits 13937735 peak 33 first 210141 last 0
+ray 3 hits 10422461 peak 19 first 236127 last -1
+ray 4 hits 4614850 peak 10 first 42969 last 0
+ray 5 hits 10670687 peak 18 first 1498 last 2
+ray 6 hits 7929443 peak 9 first 15 last -1
+ray 7 hits 10153923 peak 26 first 66342 last 7
+ray 128 hits 4040993 peak 9 first 17444 last -1
+ray 256 hits 6591074 peak 15 first 1068 last 0
+ray 384 hits 3382002 peak 8 first 40602 last -3
+ray 512 hits 16115725 peak 22 first 77595 last 10
+ray 640 hits 15031468 peak 28 first 107927 last -7
+ray 768 hits 8977351 peak 22 first 166579 last 2
+ray 896 hits 5696547 peak 15 first 92 last -2
+matched 15 complete paths of 1048576 cycles
